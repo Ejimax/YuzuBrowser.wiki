@@ -29,6 +29,7 @@ These filters are in uBlock Origin filter syntax, but are not supported in Berry
 - `$inline-script`
 - `$inline-font`
 - `$csp`
+- `$removeparam`
 
 ### Static extended filtering
 
